@@ -15,16 +15,16 @@
 
 ---
 
-### 💻 About Me
+### 💻 About Me 💻
 
 * I design, build, and experiment with whatever ideas I can dream up. If I have an idea for a website, application, or tool, chances are I'll end up building it.
-* My main focus is on modern web development, turning ideas into polished, interactive experiences.
+* My main focus is on modern web development and private software, turning ideas into polished, interactive experiences.
 * While I have a growing collection of public repositories, a lot more projects live privately while I'm experimenting, learning, or building client work.
-* 🚀 My favorite kind of project is one that starts with *"I wonder if I could..."*
+* My favorite kind of project is one that starts with *"I wonder if it's possible to..."*🚀
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Tech Stack & Tools 🛠️
 
 <div align="center">
 
@@ -39,7 +39,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Stats 📊
 
 <div align="center">
 
@@ -51,7 +51,7 @@
 
 ---
 
-### 🌱 Fun Facts
+### 🌱 Fun Facts 🌱
 
 * 💻 I love building things just to see if I can.
 * 🎨 I enjoy combining development, design, animation, and 3D.
@@ -63,4 +63,5 @@
 
 <div align="center">
   <i>Thanks for stopping by! Feel free to check out my repositories or connect. ✨</i>
+  <img src="https://komarev.com/ghpvc/?username=M2theatthew&color=38bdf8&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
